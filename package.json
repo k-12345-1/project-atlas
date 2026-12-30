@@ -1,0 +1,17 @@
+{
+ "name": "project-atlas",
+ "version": "1.0.0",
+ "description": "An independent operations case study",
+ "type": "module",
+ "scripts": {
+  "test": "node --test test/model.test.mjs",
+  "build": "node build.mjs"
+ },
+ "license": "UNLICENSED",
+ "dependencies": {
+  "@fontsource-variable/schibsted-grotesk": "^6.0.2",
+  "esbuild": "^0.28.2",
+  "@fontsource/cardo": "^6.0.3"
+ },
+ "private": true
+}
