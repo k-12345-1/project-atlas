@@ -2,7 +2,7 @@
 
 Can we deliver 100 expert-written tasks in 30 days? An independent operations case study by Katie Robinson, inspired by Tacit Labs' Benchmark Builder. Not affiliated with Tacit Labs.
 
-**[Open the site](https://k-12345-1.github.io/project-atlas/)**
+**[Open the site](https://project-atlas-operations.vercel.app/)**
 
 - [Executive brief](docs/Executive%20Brief.pdf)
 - [Customer update](docs/Customer%20Update.pdf)
